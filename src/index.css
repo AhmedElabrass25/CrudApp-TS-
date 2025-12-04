@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  font-family: "Comfortaa", sans-serif;
+}
+
+.container {
+  padding-right: 20px !important;
+  padding-left: 20px !important;
+}
